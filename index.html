@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Las Vegas | Entretenimiento Online</title>
+  <title>Ganamos VIP | Entretenimiento Online</title>
 
   <!-- ============================================
        CONFIGURACIÓN — EDITÁ SOLO ESTAS 2 VARIABLES
@@ -29,20 +29,21 @@
   <!-- End Meta Pixel Code -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Barlow:wght@400;600;700;900&display=swap" rel="stylesheet">
 
   <style>
     :root {
+      --purple-bg: #140726;
+      --purple-mid: #2A1456;
+      --purple-card: #1E0F3D;
+      --violet: #7C3AED;
+      --violet-2: #6D28D9;
+      --violet-light: #B79CFF;
       --gold: #F5C518;
       --gold-dark: #C49A00;
       --gold-light: #FFE066;
-      --red: #C0392B;
-      --red-bright: #E74C3C;
-      --black: #0A0A0A;
-      --dark: #111111;
-      --dark2: #1A1A1A;
       --white: #FFFFFF;
-      --gray: #AAAAAA;
+      --gray: #B4A3DA;
       --green: #00C853;
       --wa: #25D366;
     }
@@ -51,7 +52,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      background: var(--black);
+      background: var(--purple-bg);
       color: var(--white);
       font-family: 'Barlow', sans-serif;
       overflow-x: hidden;
@@ -68,6 +69,7 @@
       padding: 32px 20px 40px;
       text-align: center;
       overflow: hidden;
+      background: radial-gradient(ellipse 90% 70% at 50% 0%, var(--purple-mid) 0%, var(--purple-bg) 60%);
     }
 
     .hero::before {
@@ -75,8 +77,9 @@
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(ellipse 80% 60% at 50% 0%, rgba(192,57,43,0.2) 0%, transparent 70%),
-        radial-gradient(ellipse 60% 40% at 50% 100%, rgba(245,197,24,0.08) 0%, transparent 60%);
+        radial-gradient(ellipse 70% 50% at 15% 10%, rgba(124,58,237,0.35) 0%, transparent 65%),
+        radial-gradient(ellipse 70% 50% at 85% 15%, rgba(124,58,237,0.25) 0%, transparent 65%),
+        radial-gradient(ellipse 60% 40% at 50% 100%, rgba(245,197,24,0.07) 0%, transparent 60%);
       pointer-events: none;
     }
 
@@ -91,13 +94,13 @@
       animation: float-up linear infinite;
     }
     .particle:nth-child(1)  { left: 10%; animation-duration: 6s;  animation-delay: 0s;    width: 3px; height: 3px; }
-    .particle:nth-child(2)  { left: 25%; animation-duration: 8s;  animation-delay: 1s;    width: 5px; height: 5px; }
+    .particle:nth-child(2)  { left: 25%; animation-duration: 8s;  animation-delay: 1s;    width: 5px; height: 5px; background: var(--violet-light); }
     .particle:nth-child(3)  { left: 40%; animation-duration: 5s;  animation-delay: 2s; }
-    .particle:nth-child(4)  { left: 60%; animation-duration: 7s;  animation-delay: 0.5s;  width: 3px; height: 3px; background: var(--red-bright); }
+    .particle:nth-child(4)  { left: 60%; animation-duration: 7s;  animation-delay: 0.5s;  width: 3px; height: 3px; background: var(--violet-light); }
     .particle:nth-child(5)  { left: 75%; animation-duration: 9s;  animation-delay: 1.5s;  width: 6px; height: 6px; }
-    .particle:nth-child(6)  { left: 88%; animation-duration: 6s;  animation-delay: 3s;    background: var(--red-bright); }
+    .particle:nth-child(6)  { left: 88%; animation-duration: 6s;  animation-delay: 3s;    background: var(--violet-light); }
     .particle:nth-child(7)  { left: 50%; animation-duration: 8s;  animation-delay: 4s;    width: 3px; height: 3px; }
-    .particle:nth-child(8)  { left: 15%; animation-duration: 7s;  animation-delay: 2.5s;  width: 5px; height: 5px; background: var(--red-bright); }
+    .particle:nth-child(8)  { left: 15%; animation-duration: 7s;  animation-delay: 2.5s;  width: 5px; height: 5px; background: var(--violet-light); }
     .particle:nth-child(9)  { left: 33%; animation-duration: 10s; animation-delay: 1s; }
     .particle:nth-child(10) { left: 70%; animation-duration: 6s;  animation-delay: 0s;    width: 3px; height: 3px; }
 
@@ -108,7 +111,7 @@
       100% { bottom: 100%; opacity: 0; transform: translateX(20px) scale(0.5); }
     }
 
-    /* Luces de neón en los bordes */
+    /* Luces en los bordes */
     .neon-left, .neon-right {
       position: absolute;
       top: 10%; bottom: 10%;
@@ -116,8 +119,8 @@
       border-radius: 10px;
       animation: neon-blink 2s ease-in-out infinite;
     }
-    .neon-left  { left: 12px;  background: var(--red-bright); box-shadow: 0 0 10px var(--red-bright), 0 0 20px var(--red-bright); }
-    .neon-right { right: 12px; background: var(--gold);       box-shadow: 0 0 10px var(--gold), 0 0 20px var(--gold); animation-delay: 0.5s; }
+    .neon-left  { left: 12px;  background: var(--violet); box-shadow: 0 0 10px var(--violet), 0 0 20px var(--violet); }
+    .neon-right { right: 12px; background: var(--gold);   box-shadow: 0 0 10px var(--gold), 0 0 20px var(--gold); animation-delay: 0.5s; }
 
     @keyframes neon-blink {
       0%, 100% { opacity: 1; }
@@ -129,16 +132,16 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: rgba(192,57,43,0.15);
-      border: 1px solid rgba(231,76,60,0.5);
+      background: rgba(124,58,237,0.18);
+      border: 1px solid rgba(167,139,250,0.5);
       border-radius: 100px;
       padding: 6px 16px;
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 2px;
       text-transform: uppercase;
-      color: #FF6B6B;
-      margin-bottom: 16px;
+      color: var(--violet-light);
+      margin-bottom: 20px;
       animation: fade-in 0.6s ease both;
     }
     .badge-live .dot {
@@ -152,29 +155,54 @@
       50% { opacity: 0.5; transform: scale(0.7); }
     }
 
-    /* Logo */
-    .hero-logo {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(22px, 10vw, 52px);
-      letter-spacing: 6px;
-      color: var(--gold);
-      opacity: 0.7;
-      margin-bottom: 0;
+    /* Logo / wordmark Ganamos VIP */
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
       animation: fade-in 0.7s ease 0.05s both;
-      text-transform: uppercase;
     }
 
-    .hero-name {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(72px, 24vw, 130px);
-      line-height: 0.85;
-      letter-spacing: 2px;
-      background: linear-gradient(160deg, #FFF5CC 0%, var(--gold) 35%, var(--gold-dark) 70%, #FF6B6B 100%);
+    .brand-icon {
+      width: 38px; height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #9D6BFF 0%, var(--violet-2) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      color: #fff;
+      box-shadow: 0 0 22px rgba(124,58,237,0.55);
+      transform: rotate(-6deg);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 800;
+      font-size: clamp(32px, 10.5vw, 50px);
+      letter-spacing: 0.5px;
+      color: #fff;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    .brand-text .vip {
+      background: linear-gradient(160deg, #D9C8FF 0%, #9D6BFF 60%, var(--violet-2) 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
-      animation: fade-in 0.7s ease 0.1s both;
-      position: relative;
+    }
+
+    .hero-tagline {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: clamp(20px, 6vw, 28px);
+      letter-spacing: 0.5px;
+      color: var(--white);
+      margin-bottom: 6px;
+      animation: fade-in 0.7s ease 0.12s both;
     }
 
     .hero-sub {
@@ -183,14 +211,35 @@
       letter-spacing: 4px;
       text-transform: uppercase;
       color: var(--gray);
-      margin-top: 6px;
-      margin-bottom: 28px;
+      margin-top: 4px;
+      margin-bottom: 16px;
       animation: fade-in 0.7s ease 0.2s both;
     }
 
+    /* Platform tag — qué plataforma se ofrece */
+    .platform-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245,197,24,0.08);
+      border: 1px solid rgba(245,197,24,0.4);
+      border-radius: 100px;
+      padding: 7px 18px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--gold-light);
+      text-decoration: none;
+      margin-bottom: 24px;
+      animation: fade-in 0.7s ease 0.25s both;
+      transition: opacity 0.15s ease;
+    }
+    .platform-tag:active { opacity: 0.7; }
+    .platform-tag svg { width: 14px; height: 14px; flex-shrink: 0; }
+
     /* BONO CARD */
     .bono-card {
-      background: linear-gradient(135deg, #1E0A00 0%, #2A1000 40%, #1A0800 100%);
+      background: linear-gradient(135deg, #2A1456 0%, #3B1E70 45%, #1E0F3D 100%);
       border: 1.5px solid var(--gold);
       border-radius: 20px;
       padding: 22px 28px;
@@ -200,7 +249,7 @@
       position: relative;
       overflow: hidden;
       animation: fade-in 0.7s ease 0.3s both;
-      box-shadow: 0 0 40px rgba(192,57,43,0.2), 0 0 20px rgba(245,197,24,0.1), inset 0 1px 0 rgba(245,197,24,0.2);
+      box-shadow: 0 0 40px rgba(124,58,237,0.25), 0 0 20px rgba(245,197,24,0.12), inset 0 1px 0 rgba(245,197,24,0.2);
     }
 
     .bono-card::after {
@@ -208,7 +257,7 @@
       position: absolute;
       top: -50%; left: -50%;
       width: 200%; height: 200%;
-      background: conic-gradient(transparent 0deg, rgba(245,197,24,0.05) 60deg, transparent 120deg);
+      background: conic-gradient(transparent 0deg, rgba(245,197,24,0.06) 60deg, transparent 120deg);
       animation: rotate-glow 8s linear infinite;
       pointer-events: none;
     }
@@ -224,15 +273,16 @@
       letter-spacing: 2.5px;
       text-transform: uppercase;
       color: var(--gold);
-      opacity: 0.8;
+      opacity: 0.9;
       margin-bottom: 4px;
     }
 
     .bono-headline {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(44px, 15vw, 72px);
+      font-family: 'Poppins', sans-serif;
+      font-weight: 800;
+      font-size: clamp(40px, 14vw, 64px);
       line-height: 1;
-      letter-spacing: 2px;
+      letter-spacing: 0.5px;
       background: linear-gradient(160deg, #FFF5CC 0%, var(--gold) 60%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -241,7 +291,7 @@
 
     .bono-desc {
       font-size: 15px;
-      color: rgba(255,255,255,0.75);
+      color: rgba(255,255,255,0.8);
       margin-top: 6px;
       font-weight: 600;
     }
@@ -318,12 +368,14 @@
       padding: 40px 20px;
       max-width: 480px;
       margin: 0 auto;
+      background: linear-gradient(180deg, var(--purple-bg) 0%, #100519 100%);
     }
 
     .features-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 28px;
-      letter-spacing: 2px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 800;
+      font-size: 26px;
+      letter-spacing: 0.5px;
       color: var(--gold);
       text-align: center;
       margin-bottom: 20px;
@@ -335,8 +387,8 @@
       display: flex;
       align-items: center;
       gap: 14px;
-      background: var(--dark2);
-      border: 1px solid rgba(255,255,255,0.07);
+      background: var(--purple-card);
+      border: 1px solid rgba(167,139,250,0.18);
       border-radius: 14px;
       padding: 14px 18px;
     }
@@ -346,7 +398,7 @@
     .feature-text {
       font-size: 14px;
       font-weight: 600;
-      color: rgba(255,255,255,0.85);
+      color: rgba(255,255,255,0.9);
       line-height: 1.3;
     }
 
@@ -364,6 +416,7 @@
       max-width: 480px;
       margin: 0 auto;
       text-align: center;
+      background: #100519;
     }
 
     .payments-title {
@@ -384,13 +437,13 @@
     }
 
     .payment-chip {
-      background: var(--dark2);
-      border: 1px solid rgba(255,255,255,0.08);
+      background: var(--purple-card);
+      border: 1px solid rgba(167,139,250,0.18);
       border-radius: 10px;
       padding: 8px 14px;
       font-size: 12px;
       font-weight: 700;
-      color: rgba(255,255,255,0.7);
+      color: rgba(255,255,255,0.75);
     }
 
     /* STICKY CTA */
@@ -398,7 +451,7 @@
       position: fixed;
       bottom: 0; left: 0; right: 0;
       padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-      background: linear-gradient(to top, rgba(10,10,10,0.98) 0%, rgba(10,10,10,0) 100%);
+      background: linear-gradient(to top, rgba(16,5,25,0.98) 0%, rgba(16,5,25,0) 100%);
       z-index: 100;
       display: flex;
       justify-content: center;
@@ -410,8 +463,15 @@
       text-align: center;
       padding: 20px 20px 100px;
       font-size: 11px;
-      color: rgba(255,255,255,0.25);
+      color: rgba(255,255,255,0.3);
       line-height: 1.6;
+      background: #100519;
+    }
+
+    footer a {
+      color: var(--gold);
+      opacity: 0.7;
+      text-decoration: underline;
     }
 
     @keyframes fade-in {
@@ -438,9 +498,17 @@
       Atención 24hs · Argentina
     </div>
 
-    <div class="hero-logo">Club</div>
-    <h1 class="hero-name">LAS VEGAS</h1>
+    <div class="brand">
+      <span class="brand-icon">♠</span>
+      <span class="brand-text">GANAMOS<span class="vip">VIP</span></span>
+    </div>
+    <p class="hero-tagline">Jugá, ganá y cobrá</p>
     <p class="hero-sub">Entretenimiento Online</p>
+
+    <a href="https://ganamosvip.co/" target="_blank" rel="noopener" class="platform-tag">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.2H22l-6 4.6L18.4 22 12 17.3 5.6 22 8 13.8 2 9.2h7.6z"/></svg>
+      Plataforma oficial: ganamosvip.co
+    </a>
 
     <div class="bono-card">
       <span class="bono-emoji">🎰</span>
@@ -458,7 +526,7 @@
   </section>
 
   <section class="features">
-    <h2 class="features-title">¿Por qué Las Vegas?</h2>
+    <h2 class="features-title">¿Por qué Ganamos VIP?</h2>
     <div class="feature-list">
       <div class="feature-item">
         <span class="feature-icon">🎁</span>
@@ -475,6 +543,10 @@
       <div class="feature-item">
         <span class="feature-icon">🎮</span>
         <div class="feature-text">Atención 24hs por WhatsApp<span>Soporte inmediato, siempre disponible</span></div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">✅</span>
+        <div class="feature-text">Plataforma Ganamos VIP<span>Jugás en ganamosvip.co, la plataforma oficial</span></div>
       </div>
     </div>
   </section>
@@ -497,7 +569,8 @@
   </div>
 
   <footer>
-    Las Vegas · Entretenimiento Online · Argentina<br>
+    Ganamos VIP · Entretenimiento Online · Argentina<br>
+    Plataforma oficial: <a href="https://ganamosvip.co/" target="_blank" rel="noopener">ganamosvip.co</a><br>
     +18 · Jugá responsablemente
   </footer>
 
@@ -505,7 +578,7 @@
     // ================================================
     // INIT PIXEL + WHATSAPP — usa las variables de arriba
     // ================================================
-    const WA_MESSAGE = encodeURIComponent('Hola, quiero registrarme en Las Vegas y activar mi bono del 50% 🎰');
+    const WA_MESSAGE = encodeURIComponent('Hola, quiero registrarme en Ganamos VIP y activar mi bono del 50% 🎰');
     const WA_URL = `https://wa.me/${WA_NUMBER}?text=${WA_MESSAGE}`;
 
     // Asignar href a todos los botones
